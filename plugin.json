@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ekkozulu",
+  "displayName": "EKKOZULU",
+  "version": "1.0.0",
+  "description": "Search team conversations, read meeting summaries and transcripts, and send messages or replies in EKKOZULU.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Find decisions from our recent team discussions",
+    "Show the summary of our latest meeting",
+    "Help me reply to a message in my team"
+  ],
+  "author": {
+    "name": "Undermilli Inc.",
+    "url": "https://ekkozulu.com"
+  },
+  "homepage": "https://ekkozulu.com/integrations",
+  "repository": "https://github.com/undermilli/ekkozulu-antigravity-plugin",
+  "license": "Proprietary",
+  "keywords": [
+    "ekkozulu",
+    "team-chat",
+    "meetings",
+    "transcripts",
+    "communication",
+    "collaboration"
+  ]
+}

@@ -16,7 +16,7 @@
   },
   "homepage": "https://ekkozulu.com/integrations",
   "repository": "https://github.com/undermilli/ekkozulu-antigravity-plugin",
-  "license": "Proprietary",
+  "license": "MIT",
   "keywords": [
     "ekkozulu",
     "team-chat",

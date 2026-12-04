@@ -28,3 +28,7 @@ After installation, open **Customizations → Installed** in Antigravity and cli
 - [Privacy Policy](https://ekkozulu.com/privacy)
 - [Terms of Service](https://ekkozulu.com/terms)
 - [Support](https://ekkozulu.com/support)
+
+## License
+
+The static plugin wrapper files in this repository are licensed under the [MIT License](LICENSE). This license applies only to the plugin wrapper files and does not cover the hosted EKKOZULU service, applications, or APIs, which remain governed by the EKKOZULU [Terms of Service](https://ekkozulu.com/terms) and [Privacy Policy](https://ekkozulu.com/privacy).
